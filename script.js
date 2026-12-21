@@ -12,6 +12,8 @@ document.addEventListener('DOMContentLoaded', () => {
             if (themeIcon) {
                 themeIcon.classList.toggle('bi-moon-stars-fill', !darkMode);
                 themeIcon.classList.toggle('bi-brightness-high-fill', darkMode);
+            } else {
+                themeToggle.textContent = darkMode ? '☀' : '☾';
             }
             themeToggle.setAttribute('aria-label', darkMode ? 'Activer le mode clair' : 'Activer le mode sombre');
             themeToggle.setAttribute('title', darkMode ? 'Mode clair' : 'Mode sombre');
@@ -31,34 +33,63 @@ document.addEventListener('DOMContentLoaded', () => {
     
     // --- Mobile Menu Logic ---
     const hamburger = document.querySelector('.hamburger');
-    const nav = document.querySelector('nav');
+    const nav = document.querySelector('.main-nav');
 
     if (hamburger && nav) {
-        // Auto-open menu on catalog page
-        if (window.location.pathname.includes('catalog.html')) {
-            hamburger.classList.add('active');
-            nav.classList.add('active');
-        }
+        const closeMenu = () => {
+            hamburger.classList.remove('active');
+            nav.classList.remove('active');
+            document.body.classList.remove('menu-open');
+            hamburger.setAttribute('aria-expanded', 'false');
+        };
 
         hamburger.addEventListener('click', () => {
-            hamburger.classList.toggle('active');
-            nav.classList.toggle('active');
+            const isOpen = nav.classList.toggle('active');
+            hamburger.classList.toggle('active', isOpen);
+            document.body.classList.toggle('menu-open', isOpen);
+            hamburger.setAttribute('aria-expanded', String(isOpen));
         });
 
-        // Close menu when clicking a link
-        document.querySelectorAll('nav a').forEach(link => {
-            link.addEventListener('click', () => {
-                hamburger.classList.remove('active');
-                nav.classList.remove('active');
-            });
+        nav.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', closeMenu);
         });
 
-        // Close menu when clicking outside
-        document.addEventListener('click', (e) => {
-            if (!nav.contains(e.target) && !hamburger.contains(e.target) && nav.classList.contains('active')) {
-                hamburger.classList.remove('active');
-                nav.classList.remove('active');
+        document.addEventListener('click', event => {
+            if (!nav.contains(event.target) && !hamburger.contains(event.target)) {
+                closeMenu();
             }
+        });
+
+        document.addEventListener('keydown', event => {
+            if (event.key === 'Escape') {
+                closeMenu();
+            }
+        });
+    }
+
+    const year = document.getElementById('year');
+    if (year) {
+        year.textContent = new Date().getFullYear();
+    }
+
+    const inquiryForm = document.getElementById('inquiryForm');
+    if (inquiryForm) {
+        inquiryForm.addEventListener('submit', event => {
+            event.preventDefault();
+            if (!inquiryForm.reportValidity()) {
+                return;
+            }
+
+            const formData = new FormData(inquiryForm);
+            const message = [
+                "Bonjour Dane's Kitchen & Event Design,",
+                '',
+                `Nom : ${formData.get('firstName')} ${formData.get('lastName')}`,
+                `E-mail : ${formData.get('email')}`,
+                `Projet : ${formData.get('message')}`
+            ].join('\n');
+
+            window.location.href = `https://wa.me/50933315722?text=${encodeURIComponent(message)}`;
         });
     }
 

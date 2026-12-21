@@ -72,17 +72,16 @@ danes-kitchen-event/
 ## 🌐 Pages du site
 
 ### 🏠 Accueil — `index.html`
-- Header avec logo et navigation responsive (menu hamburger mobile)
-- Section héro avec présentation de la marque
-- Section **À propos** avec la philosophie de l'entreprise
-- Section **Services** avec cartes illustrées
-- Section **Contact** avec coordonnées directes
-- Footer avec copyright dynamique
+- Header avec logo officiel et navigation responsive
+- Hero photographique avec accès au catalogue et aux réservations
+- Présentation des créations, de l'entreprise et des services
+- Formulaire de demande envoyé directement via WhatsApp
+- Footer éditorial avec navigation, coordonnées et réseaux sociaux
 
 ### 🖼️ Catalogue — `catalog.html`
-- **Carrousel interactif** des réalisations (navigation prev/next)
-- **Grille de projets** avec photos et descriptions détaillées
-- Section contact avec appel à l'action
+- Grille responsive de produits et réalisations avec filtres par catégorie
+- Fiches avec photos, descriptions, prix et commande WhatsApp
+- Fenêtre de commande avec coordonnées, date et détails de personnalisation
 
 ---
 

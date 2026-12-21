@@ -17,46 +17,28 @@
 
 <body>
 
-    <header>
-        <img src="images/logo.png" alt="Dane's Kitchen & Event Design logo" />
-        <div class="hamburger">
-            <div class="bar"></div>
-            <div class="bar"></div>
-            <div class="bar"></div>
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" aria-label="Dane's Kitchen, accueil"><img class="brand-logo" src="images/logo.png" alt="Dane's Kitchen & Event Design"></a>
+            <button class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="main-nav" aria-label="Navigation principale">
+                <a href="catalog.html">Catalogue</a>
+                <a href="index.html#about">À propos</a>
+                <a href="index.html#services">Nos services</a>
+                <a href="index.html#contact">Contact</a>
+                <a class="button" href="index.html#contact">Commander</a>
+                <button id="themeToggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Mode sombre"></button>
+            </nav>
         </div>
-        <nav>
-            <a href="index.html">Accueil</a>
-            <a href="catalog.html">Catalogue</a>
-            <a href="index.html#about">À propos</a>
-            <a href="index.html#services">Services</a>
-            <a href="index.html#contact">Contact</a>
-            <button id="themeToggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Mode sombre">
-                <span class="theme-icon bi bi-moon-stars-fill" aria-hidden="true"></span>
-            </button>
-        </nav>
     </header>
 
-    <section class="carousel-container">
-        <div class="carousel-slide">
-            <img src="images/project_cake.png" alt="Gâteau de mariage" loading="lazy">
-            <img src="images/project_event.png" alt="Décoration événementielle" loading="lazy">
-            <img src="images/project_catering.png" alt="Service traiteur" loading="lazy">
-            <img src="images/danes_savor1.png" alt="Service traiteur" loading="lazy">
-            <img src="images/gateau_anniversaire_enfant.png" alt="Gâteau d'anniversaire pour enfant" loading="lazy">
-            <img src="images/gateau_anniversaire1.png" alt="Gâteau d'anniversaire" loading="lazy">
-            <img src="images/pate.jpeg" alt="Pâté" loading="lazy">
-            <img src="images/R.jpeg" alt="Arrangement floral" loading="lazy">
-            <img src="images/cornets.jpeg" alt="Cornets" loading="lazy">
-        </div>
-        <button class="carousel-btn prev-btn">&#10094;</button>
-        <button class="carousel-btn next-btn">&#10095;</button>
-    </section>
-
-    <section class="catalog-section">
+    <main>
+    <section class="catalog-section container">
         <div class="catalog-header">
             <div>
-                <!-- <div class="section-label">Catalogue</div> -->
+                <p class="eyebrow">Les créations Dane's</p>
                 <h2 class="section-title" style="margin-bottom:0;">Nos <em>réalisations</em></h2>
+                <p>Des créations faites maison pour vos repas et vos plus belles célébrations.</p>
             </div>
             <div class="filter-tabs">
                 <button class="filter-tab active" onclick="filterCatalog('all',this)">Tout</button>
@@ -68,31 +50,33 @@
         </div>
         <div class="catalog-grid" id="catalogGrid"></div>
     </section>
+    </main>
 
     <footer class="site-footer">
+        <div class="footer-feature"><div class="container footer-feature-inner"><p>Des moments précieux, sublimés avec goût et élégance.</p></div></div>
         <div class="footer-content">
             <div class="footer-block footer-brand">
+                <img src="images/logo.png" alt="Dane's Kitchen & Event Design">
                 <p class="footer-label">Dane's Kitchen & Event Design</p>
                 <h2>Confiez-nous vos moments les plus importants.</h2>
                 <p>
-                    Patisserie, cuisine, fleurs et decoration evenementielle sur mesure
-                    pour donner a chaque celebration une signature elegante.
+                    Pâtisserie, cuisine, fleurs et décoration événementielle sur mesure
+                    pour donner à chaque célébration une signature élégante.
                 </p>
             </div>
 
             <div class="footer-block">
-                <h3>Navigation</h3>
+                <h3>Explorer</h3>
                 <ul class="footer-links">
-                    <li><a href="index.html">Accueil</a></li>
                     <li><a href="catalog.html">Catalogue</a></li>
-                    <li><a href="index.html#about">A propos</a></li>
+                    <li><a href="index.html#about">À propos</a></li>
                     <li><a href="index.html#services">Services</a></li>
                 </ul>
             </div>
 
             <div class="footer-block footer-contact">
                 <h3>Contact</h3>
-                <p>Disponible pour anniversaires, mariages, receptions et commandes speciales.</p>
+                <p>Disponible pour anniversaires, mariages, réceptions et commandes spéciales.</p>
                 <div class="social-icons footer-socials">
                     <a class="contact-icon" href="mailto:daneskitchenevent@gmail.com" title="Email" aria-label="Envoyer un email">
                         <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#EA4335">
@@ -119,13 +103,10 @@
         </div>
 
         <div class="footer-bottom">
-            <p>&copy; <span id="year"></span> Dane's Kitchen & Event Design. Tous droits reserves.</p>
+            <p>&copy; <span id="year"></span> Dane's Kitchen & Event Design. Tous droits réservés.</p>
         </div>
     </footer>
 
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
     <script src="script.js"></script>
 
     <!-- Catalog Script -->

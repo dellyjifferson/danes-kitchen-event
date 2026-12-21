@@ -1,176 +1,110 @@
 <!DOCTYPE html>
 <html lang="fr">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Dane's Kitchen & Event Design</title>
-  <meta name="description"
-    content="Dane's Kitchen & Event Design – Pâtisserie, cuisine et design événementiel sur mesure." />
-  <link rel="apple-touch-icon" sizes="180x180" href="favicon_io/apple-touch-icon.png">
+  <meta name="description" content="Pâtisserie, cuisine, fleurs et décoration événementielle sur mesure à Port-au-Prince.">
   <link rel="icon" type="image/png" sizes="32x32" href="favicon_io/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="favicon_io/favicon-16x16.png">
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
   <link rel="stylesheet" href="styles.css">
-  <link rel="manifest" href="/site.webmanifest">
 </head>
-
 <body>
-
-  <header>
-    <img src="images/logo.png" alt="Dane's Kitchen & Event Design logo" />
-    <div class="hamburger">
-      <div class="bar"></div>
-      <div class="bar"></div>
-      <div class="bar"></div>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" aria-label="Dane's Kitchen, accueil"><img class="brand-logo" src="images/logo.png" alt="Dane's Kitchen & Event Design"></a>
+      <button class="hamburger" type="button" aria-label="Ouvrir le menu" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Navigation principale">
+        <a href="catalog.html">Catalogue</a><a href="#about">À propos</a><a href="#services">Nos services</a><a href="#contact">Contact</a>
+        <a class="button" href="#contact">Réserver un événement</a>
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Mode sombre"></button>
+      </nav>
     </div>
-    <nav>
-      <a href="index.html">Accueil</a>
-      <a href="catalog.html">Catalogue</a>
-      <a href="#about">À propos</a>
-      <a href="#services">Services</a>
-      <a href="#contact">Contact</a>
-      <button id="themeToggle" class="theme-toggle" type="button" aria-label="Activer le mode sombre" title="Mode sombre">
-        <span class="theme-icon bi bi-moon-stars-fill" aria-hidden="true"></span>
-      </button>
-    </nav>
   </header>
-
-  <section class="hero">
-    <h1>Dane's Kitchen & Event Design</h1>
-    <p>
-      Une entreprise passionnée par la pâtisserie, la cuisine et la création
-      d’événements élégants et mémorables.
-    </p>
-  </section>
-
-  <section id="about">
-    <h2>À propos</h2>
-    <p style="text-align:center; max-width:800px; margin:auto;">
-      Dane's Kitchen & Event Design est spécialisée dans la préparation de
-      délices faits maison et dans l’organisation d’événements sur mesure.
-      Chaque création est pensée avec soin, créativité et amour du détail.
-    </p>    <p style="text-align:center; max-width:800px; margin:auto; margin-top:1em;">
-      Nous proposons également un service de création de bouquets de fleurs —
-      des compositions florales sur mesure, qu'elles soient naturelles ou artificielles.
-      Bouquets élégants, centres de table raffinés et décorations florales personnalisées :
-      chaque arrangement est conçu pour sublimer vos événements et apporter une touche
-      de fraîcheur, de couleur et de beauté à chaque occasion.
-    </p>  </section>
-
-  <section id="services">
-    <h2>Nos Services</h2>
-    <div class="services">
-      <!-- Pâtisserie -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-cake2-fill"></i></div>
-        <h3>Pâtisserie</h3>
-        <p>Gâteaux personnalisés, desserts élégants et créations sucrées faites à la main</p>
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="images/project_catering.png" alt="Une table élégamment préparée pour un événement">
+      <div class="hero-content">
+        <p class="eyebrow">Pâtisserie · Cuisine · Événements</p>
+        <h1>Chaque moment mérite d’être savoureux</h1>
+        <p class="hero-copy">Découvrez une cuisine faite maison, des créations pâtissières sur mesure et une décoration pensée jusqu’au moindre détail.</p>
+        <div class="hero-actions"><a class="button" href="catalog.html">Voir le catalogue</a><a class="button button-outline" href="#contact">Réserver un événement</a></div>
       </div>
-
-      <!-- Cuisine & Traiteur -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-egg-fried"></i></div>
-        <h3>Cuisine & Traiteur</h3>
-        <p>Plats savoureux pour événements privés, réceptions et célébrations professionnelles</p>
-      </div>
-
-      <!-- Event Planning -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-calendar2-event-fill"></i></div>
-        <h3>Event Planning</h3>
-        <p>Organisation complète de mariages, anniversaires, fêtes et événements d'entreprise</p>
-      </div>
-
-      <!-- Event Design -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-palette-fill"></i></div>
-        <h3>Event Design</h3>
-        <p>Décoration, ambiance, éclairage et mise en scène élégante et moderne</p>
-      </div>
-
-      <!-- Dane's Savor Cremas -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-cup-hot-fill"></i></div>
-        <h3>Dane's Savor Cremas</h3>
-        <p>Boisson crémeuse haïtienne artisanale à base de lait de coco, épices douces et clairin pur</p>
-      </div>
-
-      <!-- Pâté Maison -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-basket-fill"></i></div>
-        <h3>Pâté Maison</h3>
-        <p>Pâté brisé garni de bœuf et poulet aromatisés aux épices locales</p>
-      </div>
-
-      <!-- Arrangements Floraux -->
-      <div class="card">
-        <div class="service-icon" aria-hidden="true"><i class="bi bi-flower1"></i></div>
-        <h3>Arrangements Floraux</h3>
-        <p>Compositions florales fraîches pour sublimer vos espaces et célébrations</p>
-      </div>
-    </div>
-  </section>
-
-  <footer id="contact" class="site-footer">
-    <div class="footer-content">
-      <div class="footer-block footer-brand">
-        <p class="footer-label">Dane's Kitchen & Event Design</p>
-        <h2>Confiez-nous vos moments les plus importants.</h2>
-        <p>
-          Patisserie, cuisine, fleurs et decoration evenementielle sur mesure
-          pour donner a chaque celebration une signature elegante.
-        </p>
-      </div>
-
-      <div class="footer-block">
-        <h3>Navigation</h3>
-        <ul class="footer-links">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="catalog.html">Catalogue</a></li>
-          <li><a href="#about">A propos</a></li>
-          <li><a href="#services">Services</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-block footer-contact">
-        <h3>Contact</h3>
-        <p>Disponible pour anniversaires, mariages, receptions et commandes speciales.</p>
-        <div class="social-icons footer-socials">
-          <a class="contact-icon" href="mailto:daneskitchenevent@gmail.com" title="Email" aria-label="Envoyer un email">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#EA4335">
-              <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
-            </svg>
+    </section>
+    <section class="featured" id="services">
+      <div class="container">
+        <div class="section-heading center fade-in">
+          <p class="eyebrow">Les créations Dane's</p>
+          <h2>Une saveur pour chaque occasion</h2>
+          <p>Des réalisations fraîches, élégantes et personnalisées pour vos célébrations.</p>
+        </div>
+        <div class="feature-grid">
+          <a class="feature-card fade-in" href="catalog.html" aria-label="Découvrir nos pâtisseries">
+            <img src="images/project_cake.png" alt="Gâteau de célébration personnalisé" loading="lazy">
+            <div class="feature-card-copy"><h3>Pâtisserie sur mesure</h3><p>Gâteaux, desserts et douceurs personnalisés</p></div>
           </a>
-          <a class="contact-icon" href="https://wa.me/50933315722" target="_blank" rel="noopener noreferrer" title="WhatsApp" aria-label="Contacter sur WhatsApp">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#25D366">
-              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-            </svg>
+          <a class="feature-card fade-in" href="catalog.html" aria-label="Découvrir notre cuisine">
+            <img src="images/project_catering.png" alt="Cuisine et service traiteur" loading="lazy">
+            <div class="feature-card-copy"><h3>Cuisine & traiteur</h3><p>Des plats généreux pour réunir vos invités</p></div>
           </a>
-          <a class="contact-icon" href="https://www.tiktok.com/@daneskitchen_eventdesign?_r=1&_d=f26h5ma3gd9feg&sec_uid=MS4wLjABAAAAunaDsxnuTMozTuRHME03vmroTiXmszNzDnHFsS6EwYU59ikiY2I5gxmKJ7kp-KB5&share_author_id=7175509925934007301&sharer_language=en&source=h5_m&u_code=f26h70fjeikl2f&item_author_type=2&utm_source=copy&tt_from=copy&enable_checksum=1&utm_medium=ios&share_link_id=9E4EBDA2-FE5B-4BEA-B2A9-9624DAE5FC66&user_id=7610808449198261269&sec_user_id=MS4wLjABAAAAxSiync6aWz11NsRvon-AU2sZXBTaX6MG1SPSXCpF9uzVCD1Edlq7vGpJ5SHdn_dM&social_share_type=5&ug_btm=b6880,b5836&utm_campaign=client_share&share_app_id=1233" target="_blank" rel="noopener noreferrer" title="TikTok" aria-label="Voir TikTok">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#000000">
-              <path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-5.2 1.74 2.89 2.89 0 012.31-4.64 2.93 2.93 0 01.88.13V9.4a6.84 6.84 0 00-1-.05A6.33 6.33 0 005 20.1a6.34 6.34 0 0010.86-4.43v-7a8.16 8.16 0 004.77 1.52v-3.4a4.85 4.85 0 01-1-.1z"/>
-            </svg>
-          </a>
-          <a class="contact-icon" href="https://www.google.com/maps/search/?api=1&query=Port-au-Prince%2C+Haiti" target="_blank" rel="noopener noreferrer" title="Localisation" aria-label="Voir la zone de Port-au-Prince">
-            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="#1A73E8">
-              <path d="M12 2C8.14 2 5 5.14 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.86-3.14-7-7-7zm0 9.5A2.5 2.5 0 1112 6a2.5 2.5 0 010 5.5z"/>
-            </svg>
+          <a class="feature-card fade-in" href="catalog.html" aria-label="Découvrir nos décorations">
+            <img src="images/project_event.png" alt="Décoration événementielle" loading="lazy">
+            <div class="feature-card-copy"><h3>Design événementiel</h3><p>Une ambiance unique pour chaque célébration</p></div>
           </a>
         </div>
       </div>
+    </section>
+    <section class="about" id="about">
+      <div class="container about-grid">
+        <img class="about-image fade-in" src="images/gateau_anniversaire1.png" alt="Création pâtissière Dane's Kitchen" loading="lazy">
+        <div class="about-copy fade-in">
+          <p class="eyebrow">Notre savoir-faire</p>
+          <h2>Fait avec passion, servi avec élégance</h2>
+          <p>Dane's Kitchen & Event Design est spécialisée dans la préparation de délices faits maison et dans l’organisation d’événements sur mesure. Chaque création est pensée avec soin, créativité et amour du détail.</p>
+          <p>Nous créons aussi des bouquets naturels ou artificiels, des centres de table raffinés et des décorations florales personnalisées pour sublimer vos moments les plus importants.</p>
+          <div class="services">
+            <a class="service-link" href="catalog.html">Pâtisserie</a><a class="service-link" href="catalog.html">Cuisine & traiteur</a>
+            <a class="service-link" href="catalog.html">Organisation d'événements</a><a class="service-link" href="catalog.html">Arrangements floraux</a>
+            <a class="service-link" href="catalog.html">Dane's Savor Cremas</a><a class="service-link" href="catalog.html">Pâté Maison</a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="inquiry" id="contact">
+      <div class="container inquiry-grid">
+        <div>
+          <p class="eyebrow">Parlons de votre projet</p>
+          <h2>Planifions quelque chose de délicieux</h2>
+          <p class="inquiry-intro">Mariage, anniversaire, réception professionnelle ou commande spéciale : partagez vos idées et nous créerons une expérience à votre image.</p>
+          <div class="contact-details">
+            <a href="mailto:daneskitchenevent@gmail.com">✉ daneskitchenevent@gmail.com</a>
+            <a href="https://wa.me/50933315722" target="_blank" rel="noopener noreferrer">☎ +509 33 31 5722</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=Port-au-Prince%2C+Haiti" target="_blank" rel="noopener noreferrer">⌖ Port-au-Prince, Haïti</a>
+          </div>
+        </div>
+        <form class="inquiry-form" id="inquiryForm">
+          <div class="form-field"><label for="firstName">Prénom</label><input id="firstName" name="firstName" autocomplete="given-name" required></div>
+          <div class="form-field"><label for="lastName">Nom</label><input id="lastName" name="lastName" autocomplete="family-name" required></div>
+          <div class="form-field full"><label for="email">Adresse électronique</label><input id="email" name="email" type="email" autocomplete="email" placeholder="email@exemple.com" required></div>
+          <div class="form-field full"><label for="message">Parlez-nous de votre événement</label><textarea id="message" name="message" placeholder="Type d'événement, date, nombre d'invités, préférences..." required></textarea></div>
+          <button class="button" type="submit">Envoyer ma demande</button>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-feature"><div class="container footer-feature-inner"><p>Des moments précieux, sublimés avec goût et élégance.</p></div></div>
+    <div class="container footer-main">
+      <div class="footer-brand"><img src="images/logo.png" alt="Dane's Kitchen & Event Design"><p>Pâtisserie, cuisine, fleurs et décoration événementielle sur mesure pour vos célébrations.</p></div>
+      <div class="footer-column"><h3>Explorer</h3><a href="catalog.html">Catalogue</a><a href="#services">Nos services</a><a href="#about">À propos</a><a href="#contact">Contact</a></div>
+      <div class="footer-column"><h3>Services</h3><a href="catalog.html">Pâtisserie</a><a href="catalog.html">Traiteur</a><a href="catalog.html">Événements</a><a href="catalog.html">Fleurs</a></div>
+      <div class="footer-column"><h3>Nous rejoindre</h3><p>Port-au-Prince, Haïti</p><p>Sur réservation</p><div class="social-links">
+        <a href="mailto:daneskitchenevent@gmail.com" aria-label="Envoyer un e-mail">✉</a>
+        <a href="https://wa.me/50933315722" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">W</a>
+        <a href="https://www.tiktok.com/@daneskitchen_eventdesign" target="_blank" rel="noopener noreferrer" aria-label="TikTok">T</a>
+      </div></div>
     </div>
-
-    <div class="footer-bottom">
-      <p>&copy; <span id="year"></span> Dane's Kitchen & Event Design. Tous droits reserves.</p>
-    </div>
+    <div class="footer-bottom"><div class="container">&copy; <span id="year"></span> Dane's Kitchen & Event Design. Tous droits réservés.</div></div>
   </footer>
-
-  <script>
-    document.getElementById('year').textContent = new Date().getFullYear();
-  </script>
   <script src="script.js"></script>
-
 </body>
-
 </html>
