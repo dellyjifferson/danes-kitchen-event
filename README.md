@@ -91,7 +91,7 @@ danes-kitchen-event/
 |---|---|
 | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) | Structure des pages |
 | ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white) | Design responsive & animations |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Carrousel, menu mobile, interactions |
+| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) | Navigation, préférences, catalogue et formulaires |
 
 > Aucune dépendance externe — projet 100 % vanilla, léger et rapide.
 
@@ -101,7 +101,8 @@ danes-kitchen-event/
 
 - ✅ **Design responsive** — optimisé pour mobile, tablette et desktop
 - ✅ **Menu hamburger** — navigation fluide sur mobile
-- ✅ **Carrousel interactif** — galerie des réalisations avec défilement automatique
+- ✅ **Compte et préférences** — état visiteur, langue française/anglaise et thème clair/sombre
+- ✅ **Préférences locales** — sauvegardées sur l'appareil; aucune authentification n'est activée sans fournisseur choisi
 - ✅ **Animations fade-in** — apparition élégante des cartes projets au scroll
 - ✅ **Favicon personnalisé** — identité visuelle complète
 - ✅ **SEO-ready** — balises meta description sur chaque page
